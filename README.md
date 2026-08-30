@@ -4,6 +4,16 @@
 
 仓库没有硬件原理图、PCB 文件、完整接线图或可复现实机指标，因此本文只描述源码中能够确认的行为，不对瞄准精度、响应时间或比赛现场表现作推断。
 
+## 实物照片
+
+以下照片展示当前装置的实物外观，包括摄像头、双轴执行机构、控制板和移动底盘；照片仅作结构参考，不代表仓库已经完成实机验收。
+
+![装置实物与控制板](docs/images/device-overview-1.jpg)
+*图 1：装置实物与控制板。*
+
+![装置侧面与双轴机构](docs/images/device-overview-2.jpg)
+*图 2：装置侧面，可见摄像头、双轴机构与移动底盘。*
+
 ## 系统组成
 
 ```mermaid
@@ -65,6 +75,7 @@ flowchart LR
 ├── MaixCam Code/2025E/   # MaixPy 应用、模型描述、模型二进制和训练报告
 ├── M0 Code/2025_E/       # MSPM0G3507 Keil 工程、逐飞库与 TI SDK 子集
 ├── TC264 Code/2025E/     # TC264D AURIX Development Studio 工程与逐飞库
+├── docs/images/           # 项目实物照片
 ├── README.md
 └── THIRD_PARTY_NOTICES.md
 ```
