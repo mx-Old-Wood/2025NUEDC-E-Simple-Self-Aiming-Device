@@ -46,7 +46,7 @@
 
 - 本地范围：`MaixCam Code/2025E/`。
 - `main.py` 依赖 MaixPy 运行时，但本仓库未包含 MaixPy 运行时源码。
-- `app.yaml` 将应用标记为 MaixHub 生成，版本为 1.0.0，作者字段为 `11`。
+- `app.yaml` 将应用标记为 MaixHub 生成，版本为 1.0.0。
 - 主模型 `model_3356.mud` 按项目所有者说明存储在 MaixCam 内部，本仓库有意不公开；`main.py` 通过 `/root/models/model_3356.mud` 调用它。
 - `model_230613.mud`、`model_230613.cvimodel` 和 `report.json` 是 `app.yaml` 列出的公开备用模型资产，描述一个包含 `biaoba` 类别的 YOLOv5 检测器。
 - 公开模型资产旁未发现许可证或模型再发布授权。项目所有者仍需确认备用模型、报告、图标和底层训练材料的发布权利。
