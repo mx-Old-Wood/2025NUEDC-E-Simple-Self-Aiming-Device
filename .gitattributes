@@ -1,0 +1,37 @@
+* text=auto
+
+# Repository documentation and policy files
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Text project files; encodings are intentionally preserved. Most files in
+# the source snapshots already use LF, so keep checkout line endings stable.
+*.c text eol=lf
+*.h text eol=lf
+*.s text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+*.project text eol=lf
+*.cproject text eol=lf
+*.prefs text eol=lf
+*.uvproj text eol=lf
+*.uvprojx text eol=lf
+*.lsl text eol=lf
+*.mud text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.bat text eol=crlf
+
+# Binary dependencies and assets
+*.a binary
+*.lib binary
+*.LIB binary
+*.cvimodel binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary

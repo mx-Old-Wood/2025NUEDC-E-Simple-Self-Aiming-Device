@@ -1,0 +1,63 @@
+# Operating system and editor state
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Keil MDK output and per-user state
+**/Objects/
+**/Listings/
+**/DebugConfig/
+*.uvopt
+*.uvoptx
+*.uvgui.*
+*.uvguix.*
+*.scvd
+*.build_log.htm
+
+# Compiler and linker output
+*.obj
+*.o
+*.axf
+*.elf
+*.hex
+*.map
+*.lst
+*.crf
+*.__i
+*.lnp
+*.dep
+*.iex
+*.d
+*.src
+
+# AURIX Development Studio / Eclipse output
+**/Debug/
+**/Release/
+**/External GCC - Debug/
+**/External GCC - Release/
+**/.metadata/
+**/.settings/language.settings.xml
+
+# Python and MaixCam package output
+**/__pycache__/
+*.py[cod]
+**/build/
+**/dist/
+
+# MSPM0 SDK content not referenced by the committed Keil project
+/M0 Code/2025_E/libraries/components/
+/M0 Code/2025_E/libraries/sdk/third_party/CMSIS/DSP/
+/M0 Code/2025_E/libraries/sdk/third_party/mcuboot/
+/M0 Code/2025_E/libraries/sdk/ti/driverlib/lib/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
