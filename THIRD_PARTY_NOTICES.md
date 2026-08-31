@@ -4,20 +4,22 @@
 
 ## SEEKFREE MSPM0G3507 开源库
 
+- 上游参考：https://gitee.com/seekfree/MSPM0G3507_Library.git
 - 本地范围：`M0 Code/2025_E/libraries/` 以及 `M0 Code/2025_E/project/` 下由 SEEKFREE 衍生的工程框架。
 - 版本依据：`libraries/doc/version.txt` 记录为 `V1.0.0`；源码头部记录首次版本日期为 2025-06-01，开发环境为 Keil MDK 5.37。
 - 版权声明：Copyright (c) 2022 SEEKFREE / Chengdu Seekfree Technology Co., Ltd.
 - 许可证依据：源码头部声明 GNU GPL version 3 or any later version，并要求保留 SEEKFREE 版权声明。
-- 缺失材料：源码头部引用了 `libraries/doc/GPL3_permission_statement.txt` 和 `libraries/LICENSE`，但当前快照中均不存在；本地也未保留上游源码 URL 或提交记录。
+- 缺失材料：源码头部引用了 `libraries/doc/GPL3_permission_statement.txt` 和 `libraries/LICENSE`，但当前快照中均不存在；本地未保留确切提交记录。
 - 二进制依赖：Keil 工程引用了 `libraries/zf_device/zf_device_config.lib`，其旁未找到单独的二进制再发布条款。
 
 ## SEEKFREE TC264 开源库
 
+- 上游参考：https://gitee.com/seekfree/TC264_Library.git
 - 本地范围：`TC264 Code/2025E/libraries/zf_*` 以及 `TC264 Code/2025E/user/` 下由 SEEKFREE 衍生的工程框架。
 - 版本依据：`libraries/doc/version.txt` 记录为 `V3.4.0`；源码头部记录开发环境为 AURIX Development Studio 1.10.2，目标为 TC264D。
 - 版权声明：Copyright (c) 2022 SEEKFREE / Chengdu Seekfree Technology Co., Ltd.
 - 许可证依据：源码头部和 `libraries/doc/GPL3_permission_statement.txt` 声明 GNU GPL version 3 or any later version。
-- 缺失材料：源码头部引用了 `libraries/LICENSE`，但当前快照中不存在；本地也未保留上游源码 URL 或提交记录。
+- 缺失材料：源码头部引用了 `libraries/LICENSE`，但当前快照中不存在；本地未保留确切提交记录。
 - 二进制依赖：仓库保留了 `libraries/zf_device/zf_device_config.a`，其旁未找到单独的二进制再发布条款。
 
 ## Texas Instruments MSPM0 SDK 组件
